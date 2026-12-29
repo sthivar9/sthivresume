@@ -34,20 +34,20 @@ const links = [
   {
     icon: MailIcon,
     label: "Email",
-    href: "mailto:your@email.com",
-    display: "your@email.com",
+    href: "mailto:sthivar9@email.com",
+    display: "sthivar9@email.com",
   },
   {
     icon: LinkedInIcon,
     label: "LinkedIn",
-    href: "https://linkedin.com/in/yourhandle",
-    display: "linkedin.com/in/yourhandle",
+    href: "https://www.linkedin.com/in/sthivar-magar-4a59501b9/",
+    display: "linkedin.com/in/Sthivar Magar",
   },
   {
     icon: GitHubIcon,
     label: "GitHub",
-    href: "https://github.com/yourhandle",
-    display: "github.com/yourhandle",
+    href: "https://github.com/sthivar9",
+    display: "https://github.com/sthivar9",
   },
 ];
 
