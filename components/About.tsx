@@ -66,7 +66,7 @@ export default function About() {
               >
                 Location
               </p>
-              <p className="font-syne font-semibold text-sm">Nepal</p>
+              <p className="font-syne font-semibold text-sm">Khardi West, Thane, Maharashtra</p>
             </div>
             <div
               className="p-6 border"
@@ -79,10 +79,27 @@ export default function About() {
                 className="text-xs tracking-widest uppercase mb-1"
                 style={{ color: "var(--text-muted)" }}
               >
-                Available For
+                Languages
               </p>
               <p className="font-syne font-semibold text-sm">
-                Freelance &amp; Full-time
+                English, Marathi, Hindi
+              </p>
+            </div>
+            <div
+              className="p-6 border"
+              style={{
+                borderColor: "var(--border)",
+                backgroundColor: "var(--bg-2)",
+              }}
+            >
+              <p
+                className="text-xs tracking-widest uppercase mb-1"
+                style={{ color: "var(--text-muted)" }}
+              >
+                Hobbies
+              </p>
+              <p className="font-syne font-semibold text-sm">
+                Bike riding, Exploring new places
               </p>
             </div>
           </div>
@@ -93,25 +110,19 @@ export default function About() {
               className="text-lg md:text-xl leading-relaxed mb-6"
               style={{ color: "var(--text-muted)", lineHeight: 1.9 }}
             >
-              I&apos;m a developer with a passion for building things that are
-              both functional and visually sharp. I care about every detail —
-              from the structure of the code to the feel of the interface.
+              I&apos;m a developer pursuing M.Sc. Information Technology at Homi Bhabha State University, Mumbai. I build practical software that solves real problems — from AI-powered web apps to mobile financial tools.
             </p>
             <p
               className="text-lg md:text-xl leading-relaxed mb-6"
               style={{ color: "var(--text-muted)", lineHeight: 1.9 }}
             >
-              I thrive in environments where I can solve real problems, learn
-              fast, and ship work that people actually use. Good design and clean
-              code aren&apos;t at odds — they&apos;re the same thing.
+              I care about every layer of a product — the architecture, the interface, and the experience. Clean code and thoughtful design aren&apos;t trade-offs; they go hand in hand.
             </p>
             <p
               className="text-lg md:text-xl leading-relaxed"
               style={{ color: "var(--text-muted)", lineHeight: 1.9 }}
             >
-              When I&apos;m not building, I&apos;m exploring new technologies,
-              contributing to open source, or finding new ways to make the web a
-              better place.
+              Outside of coding, I enjoy bike riding and exploring new places — adventure keeps the mind sharp.
             </p>
           </div>
         </div>

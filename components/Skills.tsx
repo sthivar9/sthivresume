@@ -4,20 +4,20 @@ import { useReveal } from "@/hooks/useReveal";
 
 const skillGroups = [
   {
-    category: "Languages",
-    skills: ["TypeScript", "JavaScript", "Python", "HTML", "CSS"],
+    category: "Programming Languages",
+    skills: ["C/C++", "Python", "Java", "JavaScript", "TypeScript", "C#"],
   },
   {
-    category: "Frameworks",
-    skills: ["React", "Next.js", "Node.js", "Express", "Tailwind CSS"],
+    category: "Frameworks & Technologies",
+    skills: ["Next.js", "React", "Flutter", "Node.js", "Tailwind CSS", "HTML", "CSS"],
   },
   {
     category: "Tools",
-    skills: ["Git", "GitHub", "VS Code", "Figma", "Vercel"],
+    skills: ["Git", "GitHub", "VS Code", "Unreal Engine", "Excel"],
   },
   {
-    category: "Concepts",
-    skills: ["REST APIs", "Responsive Design", "Performance", "Accessibility", "SEO"],
+    category: "Soft Skills",
+    skills: ["Typing", "Communication", "Teamwork", "Problem Solving", "Project Planning"],
   },
 ];
 

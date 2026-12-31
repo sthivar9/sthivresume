@@ -52,7 +52,7 @@ export default function Hero() {
           className="animate-fade-up delay-500 mt-6 font-syne font-semibold text-2xl md:text-3xl"
           style={{ color: "var(--text-muted)" }}
         >
-          Developer &amp; Creator
+          M.Sc. Information Technology
         </p>
 
         {/* Tagline */}
@@ -60,7 +60,7 @@ export default function Hero() {
           className="animate-fade-up delay-700 mt-4 text-base md:text-lg max-w-lg"
           style={{ color: "var(--text-muted)", lineHeight: 1.7 }}
         >
-          Building clean, purposeful digital experiences — one line at a time.
+          Developer with a passion for building practical, meaningful software — from AI apps to mobile solutions.
         </p>
 
         {/* Divider */}

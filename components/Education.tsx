@@ -4,14 +4,24 @@ import { useReveal } from "@/hooks/useReveal";
 
 const education = [
   {
-    degree: "Bachelor of Science in Computer Science",
-    institution: "Tribhuvan University",
-    year: "2020 – 2024",
+    degree: "M.Sc. Information Technology",
+    institution: "Homi Bhabha State University, Fort Mumbai",
+    year: "2024 – 2026",
   },
   {
-    degree: "Higher Secondary Education (Science)",
-    institution: "Secondary School",
-    year: "2018 – 2020",
+    degree: "B.Sc. Information Technology",
+    institution: "Elphinstone College, Fort Mumbai",
+    year: "2021 – 2024",
+  },
+  {
+    degree: "12th Science (Electronics)",
+    institution: "Elphinstone College, Fort Mumbai",
+    year: "2021",
+  },
+  {
+    degree: "10th (Secondary School)",
+    institution: "Varekar English School, Diva, Thane",
+    year: "2019",
   },
 ];
 
